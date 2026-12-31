@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rclone – informacje o aplikacji</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #1b1b1b; --bg: #fafafa; --muted: #5c5c5c; --card: #fff; --line: #e3e3e3; --link: #0b5cad; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #ececec; --bg: #141414; --muted: #a8a8a8; --card: #1e1e1e; --line: #333; --link: #7fb3ff; } }
+    body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+    h1 { font-size: 1.9rem; margin: 0 0 .25rem; }
+    h2 { font-size: 1.2rem; margin: 1.8rem 0 .5rem; }
+    .muted { color: var(--muted); }
+    table { border-collapse: collapse; width: 100%; margin-top: .5rem; }
+    td { padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+    td:first-child { color: var(--muted); white-space: nowrap; width: 11em; }
+    a { color: var(--link); }
+    footer { margin-top: 40px; font-size: .95rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <p class="muted"><a href="/">Aplikacje</a> › rclone</p>
+  <h1>rclone</h1>
+  <p class="muted">Synchronizacja plików z Dyskiem Google</p>
+
+  <h2>Do czego służy</h2>
+  <p>Prywatna instalacja programu <a href="https://rclone.org/">rclone</a>. Służy wyłącznie właścicielowi do
+     kopiowania własnych plików między własnymi komputerami a własnym Dyskiem Google. Aplikacja nie jest
+     udostępniana innym osobom.</p>
+
+  <h2>Jak korzysta z Dysku Google</h2>
+  <table>
+    <tr><td>Autoryzacja</td><td>OAuth 2.0. Właściciel konta loguje się na stronie Google; aplikacja nigdy nie pyta
+      o hasło do konta Google. Dostęp można cofnąć w każdej chwili na
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</td></tr>
+    <tr><td>Zakres</td><td>Odczyt i zapis plików na Dysku Google właściciela konta.</td></tr>
+    <tr><td>Dane</td><td>Opisuje je <a href="polityka-prywatnosci.html">polityka prywatności</a>.</td></tr>
+  </table>
+
+  <footer>Kontakt: <a href="mailto:admin@taniejo.pl">admin@taniejo.pl</a> · Ostatnia aktualizacja: 31.12.2026</footer>
+</main>
+</body>
+</html>
